@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import "tailwindcss";
+
+/* Tailwind v4: define custom theme tokens inside @theme */
+@theme {
+  --color-primary: #5044E5;
+  --font-sans: 'Manrope', sans-serif;
+}
+
+/* Tailwind v4: enable dark mode via the .dark class */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Global styles */
+* {
+  font-family: 'Manrope', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  cursor:none;
+}
